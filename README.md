@@ -36,6 +36,7 @@ npm install
 cp .env.example .env
 php artisan key:generate
 # atur DB_DATABASE, DB_USERNAME, DB_PASSWORD di file .env
+# isi juga ADMIN_PASSWORD dengan password admin pilihanmu
 
 php artisan migrate --seed   # membuat tabel + data menu & akun admin
 npm run dev                  # di terminal terpisah
@@ -43,6 +44,8 @@ php artisan serve
 ```
 
 Buka `http://localhost:8000` untuk halaman menu dan `http://localhost:8000/admin/login` untuk dashboard admin.
+
+Untuk mengganti password admin, jalankan `php artisan admin:password`. Semua sesi login yang aktif ikut dikeluarkan.
 
 ## 📁 Struktur Singkat
 
