@@ -7,14 +7,14 @@ Aplikasi web pemesanan makanan untuk **Biterito**, hidangan praktis bergizi seim
 **Pelanggan**
 - Melihat menu (Biterito Gulai, Rendang, Balado, minuman, dll.)
 - Keranjang belanja dan checkout
-- Memilih tanggal dan sesi pengantaran
+- Memilih sesi pengantaran
 - Halaman pembayaran QRIS/transfer dengan unggah bukti bayar
-- Konfirmasi dan notifikasi pesanan lewat WhatsApp
 
 **Admin**
 - Login admin (dengan *rate limiting*)
 - Dashboard daftar pesanan
 - Detail pesanan, ubah status pesanan dan status pembayaran
+- Membuka pesan WhatsApp yang sudah terisi untuk mengabari status pesanan ke pelanggan (dikirim manual)
 - Hapus pesanan
 
 ## 🛠️ Teknologi
